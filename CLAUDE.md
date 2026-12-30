@@ -38,7 +38,7 @@ no formato `<n> - <descrição>`.
 
 ## Convenções
 
-- Segue a skill `java-clean-architecture`: sem comentários, campos do menor para o maior, mensagens
+- Segue a skill `java-mvc-clean-architecture`: sem comentários, campos do menor para o maior, mensagens
   terminando em `!`, imports no padrão do IntelliJ como no OrbitAPI.
 - A exceção são os rótulos `// Nome` dos grupos de dependências do `build.gradle.kts` (Spring Boot,
   RabbitMQ, MapStruct, Lombok, Logging, Swagger e Testes), cada grupo da linha mais curta para a mais longa.
